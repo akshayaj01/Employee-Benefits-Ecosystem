@@ -26,6 +26,7 @@ import {
 import { AuthShell } from "./components/auth/AuthShell";
 import { LoginSignup } from "./components/auth/LoginSignup";
 import { OTPVerification } from "./components/auth/OTPVerification";
+import { BenefitsExperience } from "./components/benefits/BenefitsApp";
 import { AnalyzingTransition } from "./components/onboarding/AnalyzingTransition";
 import { PageShell } from "./components/onboarding/Layout";
 import {
@@ -258,7 +259,8 @@ function AppRoutes() {
     <>
       <ScrollToTop />
       <Routes>
-        <Route path="/" element={<FlowSelectorPage />} />
+        <Route path="/" element={<BenefitsExperience />} />
+        <Route path="/gifting-demo" element={<FlowSelectorPage />} />
         <Route
           path="/landing"
           element={<LandingPage onStartAuth={startAuthTransition} />}
